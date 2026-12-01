@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at": "2026-12-01 14:59",
+    "updated_at": "2026-12-01 15:04",
     "data_as_of": "2026-12-01",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-11-27 起，8 个文件，297772 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-11-27 起，8 个文件，298392 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
       "gsc": "Search Console API（服务账号只读）",
@@ -21,8 +21,8 @@
     "orders_total": 5,
     "revenue_total": 569.29,
     "aov": 113.86,
-    "visitors_today": 632,
-    "human_product_views_today": 63,
+    "visitors_today": 671,
+    "human_product_views_today": 70,
     "conversion_today_pct": 0.0,
     "days_since_last_real_order": 81
   },
@@ -224,28 +224,28 @@
     },
     {
       "date": "2026-12-01",
-      "cf_requests": 30554,
-      "cf_pageviews": 8364,
-      "cf_cached": 8028,
-      "cf_uniques": 632,
+      "cf_requests": 31065,
+      "cf_pageviews": 8496,
+      "cf_cached": 8144,
+      "cf_uniques": 671,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 43134,
-      "origin_bot": 38366,
-      "origin_human": 4768,
-      "human_product_views": 63,
-      "human_unique_ips": 441,
+      "origin_total": 43754,
+      "origin_bot": 38632,
+      "origin_human": 5122,
+      "human_product_views": 70,
+      "human_unique_ips": 524,
       "partial_day": true
     }
   ],
   "traffic_sources": {
     "window": "2026-11-27 至 2026-12-01（仅日志覆盖日期内的人类产品页浏览）",
-    "total": 383,
+    "total": 390,
     "split": {
       "google": 0,
       "pinterest": 0,
       "instagram": 0,
-      "direct": 157,
+      "direct": 164,
       "internal": 225,
       "other": 1
     }
@@ -263,8 +263,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-twisted-cable-chain-day-collar-gold-tone-with-polished-barrel-clasp/",
-      "views_14d": 18,
-      "views_today": 3
+      "views_14d": 19,
+      "views_today": 4
     },
     {
       "id": 8601,
@@ -278,8 +278,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-braided-mesh-chain-necklace-polished-stainless-steel-with-smooth-barrel-clasp/",
-      "views_14d": 18,
-      "views_today": 3
+      "views_14d": 19,
+      "views_today": 4
     },
     {
       "id": 8663,
@@ -293,8 +293,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-gold-block-bar-necklace-gold-tone-titanium-steel-on-fine-snake-chain-with-lobster-clasp/",
-      "views_14d": 22,
-      "views_today": 2
+      "views_14d": 23,
+      "views_today": 3
     },
     {
       "id": 8599,
@@ -308,8 +308,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-beaded-ball-chain-necklace-polished-stainless-steel-with-textured-barrel-clasp/",
-      "views_14d": 20,
-      "views_today": 4
+      "views_14d": 21,
+      "views_today": 5
     },
     {
       "id": 8592,
@@ -323,8 +323,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-mirror-pendant-necklace-polished-titanium-steel-on-fine-rope-chain/",
-      "views_14d": 19,
-      "views_today": 4
+      "views_14d": 20,
+      "views_today": 5
     },
     {
       "id": 8809,
@@ -478,35 +478,14 @@
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-11-30 22:59:32",
-    "plugin_updates": [
-      {
-        "name": "kadence-blocks",
-        "version": "3.9.1.2",
-        "update_version": "3.9.2"
-      },
-      {
-        "name": "seo-by-rank-math",
-        "version": "1.0.282",
-        "update_version": "1.0.283"
-      },
-      {
-        "name": "google-site-kit",
-        "version": "1.192.0",
-        "update_version": "1.193.0"
-      },
-      {
-        "name": "wp-mail-smtp",
-        "version": "4.10.4",
-        "update_version": "4.10.5"
-      }
-    ],
+    "site_now": "2026-11-30 23:05:00",
+    "plugin_updates": [],
     "plugin_updates_error": null
   },
   "integrations": {
     "gmc": {
       "status": "已接入（只读）",
-      "reason": "14 款商品免费列表全部未批准（Misrepresentation 警告）；运费服务与退货政策已于 12-01 补齐，Feed 运费列已清空，待 Google 重新抓取后提交复核（页面暂无复核按钮）。"
+      "reason": "14 款商品免费列表全部未批准（Misrepresentation 警告）；运费服务与退货政策已于 12-01 补齐，复核已于 12-01 提交，等待 Google 审核，需几天。"
     },
     "gsc": {
       "status": "已接入（只读）",
@@ -826,12 +805,7 @@
     {
       "level": "red",
       "tag": "GMC",
-      "text": "Merchant Center Misrepresentation 警告（2026-11-19，Merchant ID 5675110197）：免费列表与购物广告无法展示；根因已修（387 个幽灵商品已删、商家信息已补），运费服务与退货政策已于 12-01 补齐，Feed 运费列已清空，14 款仍全部未批准；待 Google 重新抓取后提交复核（页面暂无复核按钮）。"
-    },
-    {
-      "level": "yellow",
-      "tag": "插件更新",
-      "text": "有 4 个插件可更新：kadence-blocks 3.9.1.2→3.9.2、seo-by-rank-math 1.0.282→1.0.283、google-site-kit 1.192.0→1.193.0、wp-mail-smtp 4.10.4→4.10.5（2026-11-19 曾更新失败 3 个，更新前请先备份）。"
+      "text": "Merchant Center Misrepresentation 警告（2026-11-19，Merchant ID 5675110197）：免费列表与购物广告无法展示；根因已修（387 个幽灵商品已删、商家信息已补），运费服务与退货政策已于 12-01 补齐，Feed 运费列已清空，14 款仍全部未批准；复核已于 12-01 提交（Review requested），等待 Google 审核，需几天。"
     },
     {
       "level": "info",
