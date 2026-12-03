@@ -1,18 +1,18 @@
 {
   "meta": {
-    "updated_at": "2026-12-03 14:59",
+    "updated_at": "2026-12-03 15:02",
     "data_as_of": "2026-12-03",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-11-29 起，8 个文件，277757 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-11-29 起，8 个文件，278082 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
       "gmc": "Merchant API（服务账号只读，Merchant ID 5675110197）"
     },
     "errors": [
-      "Google GSC：GSC 拉取失败：Remote end closed connection without response"
+      "Google GSC：GSC 拉取失败：IncompleteRead(1589 bytes read)"
     ]
   },
   "kpis": {
@@ -22,8 +22,8 @@
     "orders_total": 5,
     "revenue_total": 569.29,
     "aov": 113.86,
-    "visitors_today": 657,
-    "human_product_views_today": 130,
+    "visitors_today": 695,
+    "human_product_views_today": 134,
     "conversion_today_pct": 0.0,
     "days_since_last_real_order": 83
   },
@@ -225,28 +225,28 @@
     },
     {
       "date": "2026-12-03",
-      "cf_requests": 29519,
-      "cf_pageviews": 7933,
-      "cf_cached": 7937,
-      "cf_uniques": 657,
+      "cf_requests": 29888,
+      "cf_pageviews": 8039,
+      "cf_cached": 8051,
+      "cf_uniques": 695,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 44396,
-      "origin_bot": 39515,
-      "origin_human": 4881,
-      "human_product_views": 130,
-      "human_unique_ips": 540,
+      "origin_total": 44721,
+      "origin_bot": 39699,
+      "origin_human": 5022,
+      "human_product_views": 134,
+      "human_unique_ips": 541,
       "partial_day": true
     }
   ],
   "traffic_sources": {
     "window": "2026-11-29 至 2026-12-03（仅日志覆盖日期内的人类产品页浏览）",
-    "total": 535,
+    "total": 539,
     "split": {
       "google": 0,
       "pinterest": 0,
       "instagram": 0,
-      "direct": 313,
+      "direct": 317,
       "internal": 221,
       "other": 1
     }
@@ -264,8 +264,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-twisted-cable-chain-day-collar-gold-tone-with-polished-barrel-clasp/",
-      "views_14d": 18,
-      "views_today": 4
+      "views_14d": 19,
+      "views_today": 5
     },
     {
       "id": 8601,
@@ -279,8 +279,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-braided-mesh-chain-necklace-polished-stainless-steel-with-smooth-barrel-clasp/",
-      "views_14d": 19,
-      "views_today": 3
+      "views_14d": 20,
+      "views_today": 4
     },
     {
       "id": 8663,
@@ -294,8 +294,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-gold-block-bar-necklace-gold-tone-titanium-steel-on-fine-snake-chain-with-lobster-clasp/",
-      "views_14d": 20,
-      "views_today": 4
+      "views_14d": 21,
+      "views_today": 5
     },
     {
       "id": 8599,
@@ -309,8 +309,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-beaded-ball-chain-necklace-polished-stainless-steel-with-textured-barrel-clasp/",
-      "views_14d": 17,
-      "views_today": 3
+      "views_14d": 18,
+      "views_today": 4
     },
     {
       "id": 8592,
@@ -479,7 +479,7 @@
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-12-02 22:59:26",
+    "site_now": "2026-12-02 23:03:10",
     "plugin_updates": [],
     "plugin_updates_error": null
   },
@@ -490,7 +490,7 @@
     },
     "gsc": {
       "status": "未接入",
-      "reason": "GSC 数据拉取失败：GSC 拉取失败：Remote end closed connection without response；下次 15:00 自动重试。"
+      "reason": "GSC 数据拉取失败：GSC 拉取失败：IncompleteRead(1589 bytes read)；下次 15:00 自动重试。"
     },
     "ga4": {
       "status": "已接入（只读）",
@@ -608,7 +608,7 @@
     },
     "gsc": {
       "status": "error",
-      "error": "GSC 拉取失败：Remote end closed connection without response"
+      "error": "GSC 拉取失败：IncompleteRead(1589 bytes read)"
     },
     "gmc": {
       "status": "ok",
