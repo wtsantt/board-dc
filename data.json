@@ -1,18 +1,18 @@
 {
   "meta": {
-    "updated_at": "2026-12-03 15:02",
+    "updated_at": "2026-12-03 15:04",
     "data_as_of": "2026-12-03",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-11-29 起，8 个文件，278082 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-11-29 起，8 个文件，278171 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
       "gmc": "Merchant API（服务账号只读，Merchant ID 5675110197）"
     },
     "errors": [
-      "Google GSC：GSC 拉取失败：IncompleteRead(1589 bytes read)"
+      "Google GSC：GSC 拉取失败：IncompleteRead(192 bytes read)"
     ]
   },
   "kpis": {
@@ -22,8 +22,8 @@
     "orders_total": 5,
     "revenue_total": 569.29,
     "aov": 113.86,
-    "visitors_today": 695,
-    "human_product_views_today": 134,
+    "visitors_today": 705,
+    "human_product_views_today": 135,
     "conversion_today_pct": 0.0,
     "days_since_last_real_order": 83
   },
@@ -225,28 +225,28 @@
     },
     {
       "date": "2026-12-03",
-      "cf_requests": 29888,
-      "cf_pageviews": 8039,
-      "cf_cached": 8051,
-      "cf_uniques": 695,
+      "cf_requests": 30007,
+      "cf_pageviews": 8069,
+      "cf_cached": 8075,
+      "cf_uniques": 705,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 44721,
-      "origin_bot": 39699,
-      "origin_human": 5022,
-      "human_product_views": 134,
-      "human_unique_ips": 541,
+      "origin_total": 44810,
+      "origin_bot": 39767,
+      "origin_human": 5043,
+      "human_product_views": 135,
+      "human_unique_ips": 542,
       "partial_day": true
     }
   ],
   "traffic_sources": {
     "window": "2026-11-29 至 2026-12-03（仅日志覆盖日期内的人类产品页浏览）",
-    "total": 539,
+    "total": 540,
     "split": {
       "google": 0,
       "pinterest": 0,
       "instagram": 0,
-      "direct": 317,
+      "direct": 318,
       "internal": 221,
       "other": 1
     }
@@ -324,8 +324,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-mirror-pendant-necklace-polished-titanium-steel-on-fine-rope-chain/",
-      "views_14d": 15,
-      "views_today": 4
+      "views_14d": 16,
+      "views_today": 5
     },
     {
       "id": 8809,
@@ -479,7 +479,7 @@
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-12-02 23:03:10",
+    "site_now": "2026-12-02 23:04:40",
     "plugin_updates": [],
     "plugin_updates_error": null
   },
@@ -490,7 +490,7 @@
     },
     "gsc": {
       "status": "未接入",
-      "reason": "GSC 数据拉取失败：GSC 拉取失败：IncompleteRead(1589 bytes read)；下次 15:00 自动重试。"
+      "reason": "GSC 数据拉取失败：GSC 拉取失败：IncompleteRead(192 bytes read)；下次 15:00 自动重试。"
     },
     "ga4": {
       "status": "已接入（只读）",
@@ -608,7 +608,7 @@
     },
     "gsc": {
       "status": "error",
-      "error": "GSC 拉取失败：IncompleteRead(1589 bytes read)"
+      "error": "GSC 拉取失败：IncompleteRead(192 bytes read)"
     },
     "gmc": {
       "status": "ok",
