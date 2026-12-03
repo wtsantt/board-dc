@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at": "2026-12-02 14:59",
-    "data_as_of": "2026-12-02",
+    "updated_at": "2026-12-03 10:29",
+    "data_as_of": "2026-12-03",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-11-28 起，8 个文件，288676 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-11-29 起，8 个文件，263086 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
       "gsc": "Search Console API（服务账号只读）",
@@ -21,27 +21,12 @@
     "orders_total": 5,
     "revenue_total": 569.29,
     "aov": 113.86,
-    "visitors_today": 763,
-    "human_product_views_today": 119,
+    "visitors_today": 227,
+    "human_product_views_today": 106,
     "conversion_today_pct": 0.0,
-    "days_since_last_real_order": 82
+    "days_since_last_real_order": 83
   },
   "traffic_daily": [
-    {
-      "date": "2026-11-19",
-      "cf_requests": 114726,
-      "cf_pageviews": 31789,
-      "cf_cached": 31484,
-      "cf_uniques": 1423,
-      "log_covered": false,
-      "log_partial": true,
-      "origin_total": null,
-      "origin_bot": null,
-      "origin_human": null,
-      "human_product_views": null,
-      "human_unique_ips": null,
-      "partial_day": false
-    },
     {
       "date": "2026-11-20",
       "cf_requests": 108371,
@@ -168,13 +153,13 @@
       "cf_pageviews": 27173,
       "cf_cached": 25934,
       "cf_uniques": 1692,
-      "log_covered": true,
+      "log_covered": false,
       "log_partial": true,
-      "origin_total": 32161,
-      "origin_bot": 30678,
-      "origin_human": 1483,
-      "human_product_views": 27,
-      "human_unique_ips": 292,
+      "origin_total": null,
+      "origin_bot": null,
+      "origin_human": null,
+      "human_product_views": null,
+      "human_unique_ips": null,
       "partial_day": false
     },
     {
@@ -184,12 +169,12 @@
       "cf_cached": 27399,
       "cf_uniques": 1827,
       "log_covered": true,
-      "log_partial": false,
-      "origin_total": 69556,
-      "origin_bot": 65227,
-      "origin_human": 4329,
-      "human_product_views": 91,
-      "human_unique_ips": 896,
+      "log_partial": true,
+      "origin_total": 23201,
+      "origin_bot": 21955,
+      "origin_human": 1246,
+      "human_product_views": 17,
+      "human_unique_ips": 318,
       "partial_day": false
     },
     {
@@ -224,29 +209,44 @@
     },
     {
       "date": "2026-12-02",
-      "cf_requests": 20549,
-      "cf_pageviews": 5399,
-      "cf_cached": 4963,
-      "cf_uniques": 763,
+      "cf_requests": 85300,
+      "cf_pageviews": 23957,
+      "cf_cached": 23290,
+      "cf_uniques": 2189,
+      "log_covered": true,
+      "log_partial": false,
+      "origin_total": 59459,
+      "origin_bot": 50529,
+      "origin_human": 8930,
+      "human_product_views": 157,
+      "human_unique_ips": 1288,
+      "partial_day": false
+    },
+    {
+      "date": "2026-12-03",
+      "cf_requests": 9495,
+      "cf_pageviews": 2773,
+      "cf_cached": 2789,
+      "cf_uniques": 227,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 36258,
-      "origin_bot": 29713,
-      "origin_human": 6545,
-      "human_product_views": 119,
-      "human_unique_ips": 804,
+      "origin_total": 29725,
+      "origin_bot": 27625,
+      "origin_human": 2100,
+      "human_product_views": 106,
+      "human_unique_ips": 387,
       "partial_day": true
     }
   ],
   "traffic_sources": {
-    "window": "2026-11-28 至 2026-12-02（仅日志覆盖日期内的人类产品页浏览）",
-    "total": 468,
+    "window": "2026-11-29 至 2026-12-03（仅日志覆盖日期内的人类产品页浏览）",
+    "total": 511,
     "split": {
       "google": 0,
       "pinterest": 0,
       "instagram": 0,
-      "direct": 222,
-      "internal": 245,
+      "direct": 303,
+      "internal": 207,
       "other": 1
     }
   },
@@ -263,8 +263,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-twisted-cable-chain-day-collar-gold-tone-with-polished-barrel-clasp/",
-      "views_14d": 20,
-      "views_today": 5
+      "views_14d": 17,
+      "views_today": 3
     },
     {
       "id": 8601,
@@ -278,8 +278,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-braided-mesh-chain-necklace-polished-stainless-steel-with-smooth-barrel-clasp/",
-      "views_14d": 21,
-      "views_today": 5
+      "views_14d": 18,
+      "views_today": 2
     },
     {
       "id": 8663,
@@ -293,7 +293,7 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-gold-block-bar-necklace-gold-tone-titanium-steel-on-fine-snake-chain-with-lobster-clasp/",
-      "views_14d": 23,
+      "views_14d": 19,
       "views_today": 3
     },
     {
@@ -308,8 +308,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-beaded-ball-chain-necklace-polished-stainless-steel-with-textured-barrel-clasp/",
-      "views_14d": 19,
-      "views_today": 4
+      "views_14d": 16,
+      "views_today": 2
     },
     {
       "id": 8592,
@@ -323,7 +323,7 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-mirror-pendant-necklace-polished-titanium-steel-on-fine-rope-chain/",
-      "views_14d": 16,
+      "views_14d": 13,
       "views_today": 2
     },
     {
@@ -338,8 +338,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/polished-silver-double-layer-openwork-bangle/",
-      "views_14d": 2,
-      "views_today": 0
+      "views_14d": 3,
+      "views_today": 1
     },
     {
       "id": 8810,
@@ -353,17 +353,17 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/brushed-silver-star-cutout-bangle/",
-      "views_14d": 0,
-      "views_today": 0
+      "views_14d": 1,
+      "views_today": 1
     }
   ],
   "content": {
     "blog_last": {
-      "id": 9030,
-      "title": "The Suitcase Test: How to Pack a Necklace for Christmas Travel (and Which Pieces Survive It)",
-      "date": "2026-12-01 18:25:04",
-      "url": "https://discreetcollars.com/suitcase-test-pack-necklace-christmas-travel/",
-      "date_cst": "2026-12-02 10:25:04"
+      "id": 9044,
+      "title": "Jewelry Goes On Last: The Dressing Order That Keeps Your Necklace Bright (and the Pause That Matters More)",
+      "date": "2026-12-02 18:27:23",
+      "url": "https://discreetcollars.com/jewelry-goes-on-last-dressing-order-perfume-lotion/",
+      "date_cst": "2026-12-03 10:27:23"
     },
     "blog_7d": 5,
     "blog_next": "明日 10:10",
@@ -478,7 +478,7 @@
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-12-01 22:59:23",
+    "site_now": "2026-12-02 18:29:34",
     "plugin_updates": [],
     "plugin_updates_error": null
   },
@@ -489,15 +489,15 @@
     },
     "gsc": {
       "status": "已接入（只读）",
-      "reason": "近 28 天点击 6、曝光 224、平均排名 21.3（数据截至 2026-11-29，约滞后 2 天）。"
+      "reason": "近 28 天点击 6、曝光 244、平均排名 21.4（数据截至 2026-11-30，约滞后 2 天）。"
     },
     "ga4": {
       "status": "已接入（只读）",
-      "reason": "GA4（G-YSHC1H91WK）：近 14 天会话 44、用户 17；近 7 天会话 33。"
+      "reason": "GA4（G-YSHC1H91WK）：近 14 天会话 46、用户 19；近 7 天会话 32。"
     },
     "funnel": {
       "status": "部分接入（GA4 事件）",
-      "reason": "近 14 天 GA4 事件：浏览商品 24 → 加购 0 → 开始结账 0 → 购买 0（站内无自有埋点，以 GA4 事件为准）。"
+      "reason": "近 14 天 GA4 事件：浏览商品 25 → 加购 0 → 开始结账 0 → 购买 0（站内无自有埋点，以 GA4 事件为准）。"
     }
   },
   "google": {
@@ -505,21 +505,21 @@
       "status": "ok",
       "error": null,
       "window_14d": {
-        "start": "2026-11-18",
-        "end": "2026-12-01",
-        "sessions": 44,
-        "users": 17,
-        "pageviews": 141
+        "start": "2026-11-19",
+        "end": "2026-12-02",
+        "sessions": 46,
+        "users": 19,
+        "pageviews": 156
       },
       "window_7d": {
-        "start": "2026-11-25",
-        "end": "2026-12-01",
-        "sessions": 33,
-        "users": 10,
-        "pageviews": 120
+        "start": "2026-11-26",
+        "end": "2026-12-02",
+        "sessions": 32,
+        "users": 11,
+        "pageviews": 103
       },
       "events_14d": {
-        "view_item": 24,
+        "view_item": 25,
         "add_to_cart": 0,
         "begin_checkout": 0,
         "purchase": 0
@@ -527,23 +527,81 @@
       "channels_14d": [
         {
           "channel": "Direct",
-          "sessions": 35
+          "sessions": 36
         },
         {
           "channel": "Organic Search",
-          "sessions": 5
+          "sessions": 6
         },
         {
           "channel": "AI Assistant",
-          "sessions": 2
+          "sessions": 3
         },
         {
           "channel": "Unassigned",
-          "sessions": 2
+          "sessions": 1
+        }
+      ],
+      "daily_14d": [
+        {
+          "date": "2026-11-26",
+          "sessions": 8,
+          "users": 4
         },
         {
-          "channel": "Organic Social",
-          "sessions": 1
+          "date": "2026-11-27",
+          "sessions": 8,
+          "users": 4
+        },
+        {
+          "date": "2026-11-29",
+          "sessions": 8,
+          "users": 3
+        },
+        {
+          "date": "2026-11-25",
+          "sessions": 6,
+          "users": 4
+        },
+        {
+          "date": "2026-11-21",
+          "sessions": 4,
+          "users": 2
+        },
+        {
+          "date": "2026-12-01",
+          "sessions": 3,
+          "users": 2
+        },
+        {
+          "date": "2026-12-02",
+          "sessions": 3,
+          "users": 3
+        },
+        {
+          "date": "2026-11-22",
+          "sessions": 2,
+          "users": 2
+        },
+        {
+          "date": "2026-11-23",
+          "sessions": 2,
+          "users": 2
+        },
+        {
+          "date": "2026-11-28",
+          "sessions": 2,
+          "users": 1
+        },
+        {
+          "date": "2026-11-24",
+          "sessions": 1,
+          "users": 1
+        },
+        {
+          "date": "2026-11-30",
+          "sessions": 1,
+          "users": 1
         }
       ]
     },
@@ -551,28 +609,90 @@
       "status": "ok",
       "error": null,
       "window_28d": {
-        "start": "2026-11-04",
-        "end": "2026-12-01",
+        "start": "2026-11-05",
+        "end": "2026-12-02",
         "clicks": 6,
-        "impressions": 224,
-        "ctr": 2.68,
-        "position": 21.3
+        "impressions": 244,
+        "ctr": 2.46,
+        "position": 21.4
       },
       "window_7d": {
-        "start": "2026-11-25",
-        "end": "2026-12-01",
+        "start": "2026-11-26",
+        "end": "2026-12-02",
         "clicks": 2,
-        "impressions": 95,
-        "ctr": 2.11,
-        "position": 19.6
+        "impressions": 112,
+        "ctr": 1.79,
+        "position": 20.2
       },
-      "data_through": "2026-11-29",
+      "data_through": "2026-11-30",
+      "daily_14d": [
+        {
+          "date": "2026-11-19",
+          "clicks": 0,
+          "impressions": 4
+        },
+        {
+          "date": "2026-11-20",
+          "clicks": 0,
+          "impressions": 13
+        },
+        {
+          "date": "2026-11-21",
+          "clicks": 1,
+          "impressions": 5
+        },
+        {
+          "date": "2026-11-22",
+          "clicks": 0,
+          "impressions": 11
+        },
+        {
+          "date": "2026-11-23",
+          "clicks": 0,
+          "impressions": 13
+        },
+        {
+          "date": "2026-11-24",
+          "clicks": 2,
+          "impressions": 15
+        },
+        {
+          "date": "2026-11-25",
+          "clicks": 0,
+          "impressions": 8
+        },
+        {
+          "date": "2026-11-26",
+          "clicks": 1,
+          "impressions": 17
+        },
+        {
+          "date": "2026-11-27",
+          "clicks": 1,
+          "impressions": 18
+        },
+        {
+          "date": "2026-11-28",
+          "clicks": 0,
+          "impressions": 25
+        },
+        {
+          "date": "2026-11-29",
+          "clicks": 0,
+          "impressions": 27
+        },
+        {
+          "date": "2026-11-30",
+          "clicks": 0,
+          "impressions": 25
+        }
+      ],
       "top_queries": [
         {
           "query": "discreet day collar",
           "clicks": 2,
-          "impressions": 14,
-          "position": 24.1
+          "impressions": 16,
+          "position": 23.3
         },
         {
           "query": "discrete day collar",
@@ -591,6 +711,12 @@
           "clicks": 0,
           "impressions": 1,
           "position": 38
+        },
+        {
+          "query": "collar depth measurement",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 99
         },
         {
           "query": "collar girth",
@@ -621,20 +747,14 @@
           "clicks": 0,
           "impressions": 1,
           "position": 17
-        },
-        {
-          "query": "day collars for men",
-          "clicks": 0,
-          "impressions": 1,
-          "position": 3
         }
       ],
       "top_pages": [
         {
           "page": "https://discreetcollars.com/",
           "clicks": 5,
-          "impressions": 59,
-          "position": 18.0
+          "impressions": 68,
+          "position": 17.7
         },
         {
           "page": "https://discreetcollars.com/day-collar-for-men/",
@@ -651,8 +771,14 @@
         {
           "page": "https://discreetcollars.com/about-us/",
           "clicks": 0,
-          "impressions": 8,
-          "position": 6.1
+          "impressions": 9,
+          "position": 6.7
+        },
+        {
+          "page": "https://discreetcollars.com/black-friday-jewelry-shopping-list-check-hardware-first/",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 44
         },
         {
           "page": "https://discreetcollars.com/blog/",
@@ -679,16 +805,10 @@
           "position": 9
         },
         {
-          "page": "https://discreetcollars.com/day-collar-meaning-privacy-context/",
+          "page": "https://discreetcollars.com/cyber-monday-how-to-judge-a-necklace-from-a-screen/",
           "clicks": 0,
-          "impressions": 11,
-          "position": 26.8
-        },
-        {
-          "page": "https://discreetcollars.com/day-collars-discretion-trust-research-guide/",
-          "clicks": 0,
-          "impressions": 22,
-          "position": 19.5
+          "impressions": 1,
+          "position": 6
         }
       ]
     },
@@ -700,85 +820,85 @@
       "products": [
         {
           "offerId": "8720",
-          "title": "accounts/5675110197/products/en~US~8720",
+          "title": "Polished Silver Apple Pendant Necklace on Fine Snake Chain",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8757",
-          "title": "accounts/5675110197/products/en~US~8757",
+          "title": "Polished Silver Knot Bracelet on Fine Link Chain",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8739",
-          "title": "accounts/5675110197/products/en~US~8739",
+          "title": "Silver Geometric Block Bead Necklace on Fine Snake Chain",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8745",
-          "title": "accounts/5675110197/products/en~US~8745",
+          "title": "Silver Beaded Chain Necklace with Intertwined Twist Rings",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8728",
-          "title": "accounts/5675110197/products/en~US~8728",
+          "title": "Polished Silver Pebble Pendant Necklace on Fine Snake Chain",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8708",
-          "title": "accounts/5675110197/products/en~US~8708",
+          "title": "Polished Silver Crescent Moon Necklace on Link Chain",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8599",
-          "title": "accounts/5675110197/products/en~US~8599",
+          "title": "Stainless Steel Beaded Ball Chain Choker — Polished Minimalist Day Collar Necklace, Everyday Waterproof",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8605",
-          "title": "accounts/5675110197/products/en~US~8605",
+          "title": "Stainless Steel Twisted Rope Chain Necklace — Minimalist Day Collar Choker, Everyday Wear",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8751",
-          "title": "accounts/5675110197/products/en~US~8751",
+          "title": "Double-Layer Silver Snake Chain Necklace with Barrel Beads",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8663",
-          "title": "accounts/5675110197/products/en~US~8663",
+          "title": "Gold Titanium Steel Block Bar Necklace — Minimalist Collarbone Chain, Adjustable",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8592",
-          "title": "accounts/5675110197/products/en~US~8592",
+          "title": "Mirror Polish Titanium Steel Pendant Necklace — Minimalist Everyday Day Collar on Fine Chain, Waterproof",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8714",
-          "title": "accounts/5675110197/products/en~US~8714",
+          "title": "Polished Silver Heart Pendant Necklace on Fine Link Chain",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8601",
-          "title": "accounts/5675110197/products/en~US~8601",
+          "title": "Stainless Steel Woven Mesh Choker Necklace — Sleek Low-Profile Day Collar, Tarnish-Free Everyday Jewelry",
           "free_approved": false,
           "issues": []
         },
         {
           "offerId": "8733",
-          "title": "accounts/5675110197/products/en~US~8733",
+          "title": "Silver Beaded Snake Chain Necklace",
           "free_approved": false,
           "issues": []
         }
@@ -799,7 +919,7 @@
       "payment": "stripe_cc",
       "date_cst": "2026-09-11 07:43:14"
     },
-    "days_since_last_real_order": 82
+    "days_since_last_real_order": 83
   },
   "alerts": [
     {
@@ -810,16 +930,16 @@
     {
       "level": "info",
       "tag": "内容",
-      "text": "博客《The Suitcase Test: How to Pack a Necklace for Christmas Travel (and Which Pieces Survive It)》已发布。"
+      "text": "博客《Jewelry Goes On Last: The Dressing Order That Keeps Your Necklace Bright (and the Pause That Matters More)》已发布。"
     }
   ],
   "notes": [
     "2026-11-17 起 Cloudflare 边缘缓存上线：源站日志只记录未命中缓存的请求，人类产品页浏览为下限，低于真实值。",
-    "源站日志只保留约 2026-11-28 起（旧日志已轮转），此前的人类浏览数无记录。",
+    "源站日志只保留约 2026-11-29 起（旧日志已轮转），此前的人类浏览数无记录。",
     "Cloudflare 今日数据为当日部分值（按 UTC 日统计，到采集时刻）。",
     "订单与博客时间为站内时区（UTC-8）换算为北京时间后统计；站内原记录如 #8499 为 2026-09-10。",
     "加购/结账数来自 GA4 事件（近 14 天），站内无自有埋点；购买事件数与订单数口径不同，以订单为准。",
     "GA4 会话为真实人类会话，与 Cloudflare 去重访客（含爬虫）口径不同，两处数字对不上是正常的。",
-    "GSC 数据约滞后 2 天（本次截至 2026-11-29）；GMC 商品状态为拉取时刻快照，警告未解除前商品仍不展示。"
+    "GSC 数据约滞后 2 天（本次截至 2026-11-30）；GMC 商品状态为拉取时刻快照，警告未解除前商品仍不展示。"
   ]
 }
