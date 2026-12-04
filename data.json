@@ -486,7 +486,7 @@
   "integrations": {
     "gmc": {
       "status": "已接入（只读）",
-      "reason": "14 款商品免费列表全部未批准（Misrepresentation 警告）；运费服务与退货政策已于 12-01 补齐，复核已于 12-01 提交，等待 Google 审核，需几天。"
+      "reason": "14 款商品免费列表全部未批准（Misrepresentation 警告）；运费服务与退货政策已于 12-01 补齐，12-01 提交的复核已于 12-04 被拒，仍是 Misrepresentation；具体原因只在 Merchant Center 里可见，须查看后再修，再次申请可能须等一段时间。"
     },
     "gsc": {
       "status": "未接入",
@@ -723,7 +723,7 @@
     {
       "level": "red",
       "tag": "GMC",
-      "text": "Merchant Center Misrepresentation 警告（2026-11-19，Merchant ID 5675110197）：免费列表与购物广告无法展示；根因已修（387 个幽灵商品已删、商家信息已补），运费服务与退货政策已于 12-01 补齐，Feed 运费列已清空，14 款仍全部未批准；复核已于 12-01 提交（Review requested），等待 Google 审核，需几天。"
+      "text": "Merchant Center Misrepresentation 警告（2026-11-19，Merchant ID 5675110197）：免费列表与购物广告无法展示；根因已修（387 个幽灵商品已删、商家信息已补），运费服务与退货政策已于 12-01 补齐，Feed 运费列已清空，14 款仍全部未批准；12-01 提交的复核已于 12-04 被拒（仍是 Misrepresentation），具体原因只在 Merchant Center 里可见，须查看后再修；再次申请可能须等一段时间。"
     },
     {
       "level": "info",
