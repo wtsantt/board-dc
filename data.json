@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at": "2026-12-06 14:59",
-    "data_as_of": "2026-12-06",
+    "updated_at": "2026-12-07 14:59",
+    "data_as_of": "2026-12-07",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-02 起，8 个文件，306855 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-03 起，8 个文件，306708 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
       "gsc": "Search Console API（服务账号只读）",
@@ -21,30 +21,15 @@
     "orders_total": 5,
     "revenue_total": 569.29,
     "aov": 113.86,
-    "visitors_today": 455,
-    "human_product_views_today": 41,
+    "visitors_today": 542,
+    "human_product_views_today": 154,
     "conversion_today_pct": 0.0,
-    "days_since_last_real_order": 86
+    "days_since_last_real_order": 87
   },
   "traffic_daily": [
     {
-      "date": "2026-11-23",
-      "cf_requests": 115793,
-      "cf_pageviews": 32607,
-      "cf_cached": 31685,
-      "cf_uniques": 1964,
-      "log_covered": false,
-      "log_partial": true,
-      "origin_total": null,
-      "origin_bot": null,
-      "origin_human": null,
-      "human_product_views": null,
-      "human_unique_ips": null,
-      "partial_day": false
-    },
-    {
       "date": "2026-11-24",
-      "cf_requests": 117206,
+      "cf_requests": 117205,
       "cf_pageviews": 32614,
       "cf_cached": 32775,
       "cf_uniques": 1636,
@@ -59,9 +44,9 @@
     },
     {
       "date": "2026-11-25",
-      "cf_requests": 103089,
-      "cf_pageviews": 28375,
-      "cf_cached": 28285,
+      "cf_requests": 103082,
+      "cf_pageviews": 28377,
+      "cf_cached": 28287,
       "cf_uniques": 1690,
       "log_covered": false,
       "log_partial": true,
@@ -74,8 +59,8 @@
     },
     {
       "date": "2026-11-26",
-      "cf_requests": 102148,
-      "cf_pageviews": 26969,
+      "cf_requests": 102158,
+      "cf_pageviews": 26971,
       "cf_cached": 26769,
       "cf_uniques": 1879,
       "log_covered": false,
@@ -89,10 +74,10 @@
     },
     {
       "date": "2026-11-27",
-      "cf_requests": 99269,
-      "cf_pageviews": 27869,
-      "cf_cached": 26906,
-      "cf_uniques": 2134,
+      "cf_requests": 99265,
+      "cf_pageviews": 27864,
+      "cf_cached": 26902,
+      "cf_uniques": 2132,
       "log_covered": false,
       "log_partial": true,
       "origin_total": null,
@@ -104,7 +89,7 @@
     },
     {
       "date": "2026-11-28",
-      "cf_requests": 93036,
+      "cf_requests": 93035,
       "cf_pageviews": 27173,
       "cf_cached": 25934,
       "cf_uniques": 1692,
@@ -119,7 +104,7 @@
     },
     {
       "date": "2026-11-29",
-      "cf_requests": 98403,
+      "cf_requests": 98404,
       "cf_pageviews": 27353,
       "cf_cached": 27399,
       "cf_uniques": 1827,
@@ -164,32 +149,32 @@
     },
     {
       "date": "2026-12-02",
-      "cf_requests": 85300,
-      "cf_pageviews": 23957,
-      "cf_cached": 23290,
+      "cf_requests": 85301,
+      "cf_pageviews": 23958,
+      "cf_cached": 23291,
       "cf_uniques": 2189,
-      "log_covered": true,
+      "log_covered": false,
       "log_partial": true,
-      "origin_total": 45508,
-      "origin_bot": 39052,
-      "origin_human": 6456,
-      "human_product_views": 105,
-      "human_unique_ips": 1072,
+      "origin_total": null,
+      "origin_bot": null,
+      "origin_human": null,
+      "human_product_views": null,
+      "human_unique_ips": null,
       "partial_day": false
     },
     {
       "date": "2026-12-03",
-      "cf_requests": 98739,
+      "cf_requests": 98735,
       "cf_pageviews": 27089,
       "cf_cached": 26349,
       "cf_uniques": 1687,
       "log_covered": true,
-      "log_partial": false,
-      "origin_total": 70498,
-      "origin_bot": 63971,
-      "origin_human": 6527,
-      "human_product_views": 167,
-      "human_unique_ips": 717,
+      "log_partial": true,
+      "origin_total": 41291,
+      "origin_bot": 36793,
+      "origin_human": 4498,
+      "human_product_views": 62,
+      "human_unique_ips": 359,
       "partial_day": false
     },
     {
@@ -209,10 +194,10 @@
     },
     {
       "date": "2026-12-05",
-      "cf_requests": 101201,
-      "cf_pageviews": 28019,
+      "cf_requests": 101202,
+      "cf_pageviews": 28020,
       "cf_cached": 27315,
-      "cf_uniques": 1441,
+      "cf_uniques": 1443,
       "log_covered": true,
       "log_partial": false,
       "origin_total": 76249,
@@ -224,30 +209,45 @@
     },
     {
       "date": "2026-12-06",
-      "cf_requests": 27385,
-      "cf_pageviews": 7884,
-      "cf_cached": 7763,
-      "cf_uniques": 455,
+      "cf_requests": 100886,
+      "cf_pageviews": 27671,
+      "cf_cached": 28796,
+      "cf_uniques": 1552,
+      "log_covered": true,
+      "log_partial": false,
+      "origin_total": 69514,
+      "origin_bot": 66935,
+      "origin_human": 2579,
+      "human_product_views": 72,
+      "human_unique_ips": 684,
+      "partial_day": false
+    },
+    {
+      "date": "2026-12-07",
+      "cf_requests": 30313,
+      "cf_pageviews": 8058,
+      "cf_cached": 7942,
+      "cf_uniques": 542,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 41825,
-      "origin_bot": 40593,
-      "origin_human": 1232,
-      "human_product_views": 41,
-      "human_unique_ips": 382,
+      "origin_total": 46879,
+      "origin_bot": 43437,
+      "origin_human": 3442,
+      "human_product_views": 154,
+      "human_unique_ips": 643,
       "partial_day": true
     }
   ],
   "traffic_sources": {
-    "window": "2026-12-02 至 2026-12-06（仅日志覆盖日期内的人类产品页浏览）",
-    "total": 581,
+    "window": "2026-12-03 至 2026-12-07（仅日志覆盖日期内的人类产品页浏览）",
+    "total": 556,
     "split": {
       "google": 1,
       "pinterest": 0,
       "instagram": 0,
-      "direct": 396,
-      "internal": 184,
-      "other": 0
+      "direct": 299,
+      "internal": 252,
+      "other": 4
     }
   },
   "products": [
@@ -264,7 +264,7 @@
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-twisted-cable-chain-day-collar-gold-tone-with-polished-barrel-clasp/",
       "views_14d": 18,
-      "views_today": 3
+      "views_today": 4
     },
     {
       "id": 8601,
@@ -279,7 +279,7 @@
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-braided-mesh-chain-necklace-polished-stainless-steel-with-smooth-barrel-clasp/",
       "views_14d": 16,
-      "views_today": 0
+      "views_today": 4
     },
     {
       "id": 8663,
@@ -293,8 +293,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-gold-block-bar-necklace-gold-tone-titanium-steel-on-fine-snake-chain-with-lobster-clasp/",
-      "views_14d": 21,
-      "views_today": 2
+      "views_14d": 23,
+      "views_today": 5
     },
     {
       "id": 8599,
@@ -308,8 +308,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-beaded-ball-chain-necklace-polished-stainless-steel-with-textured-barrel-clasp/",
-      "views_14d": 17,
-      "views_today": 1
+      "views_14d": 16,
+      "views_today": 2
     },
     {
       "id": 8592,
@@ -323,8 +323,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-mirror-pendant-necklace-polished-titanium-steel-on-fine-rope-chain/",
-      "views_14d": 15,
-      "views_today": 0
+      "views_14d": 19,
+      "views_today": 7
     },
     {
       "id": 8809,
@@ -338,8 +338,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/polished-silver-double-layer-openwork-bangle/",
-      "views_14d": 1,
-      "views_today": 0
+      "views_14d": 2,
+      "views_today": 2
     },
     {
       "id": 8810,
@@ -353,17 +353,17 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/brushed-silver-star-cutout-bangle/",
-      "views_14d": 2,
-      "views_today": 0
+      "views_14d": 3,
+      "views_today": 2
     }
   ],
   "content": {
     "blog_last": {
-      "id": 9088,
-      "title": "The Moment You Hand It Over: How to Give a Necklace on Christmas Night",
-      "date": "2026-12-05 18:20:19",
-      "url": "https://discreetcollars.com/how-to-give-a-necklace-on-christmas-night/",
-      "date_cst": "2026-12-06 10:20:19"
+      "id": 9097,
+      "title": "No Size, No Problem: How to Buy Her a Necklace Without Knowing Her Size",
+      "date": "2026-12-06 18:18:43",
+      "url": "https://discreetcollars.com/buy-a-necklace-without-knowing-her-size/",
+      "date_cst": "2026-12-07 10:18:43"
     },
     "blog_7d": 5,
     "blog_next": "明日 10:10",
@@ -472,7 +472,7 @@
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-12-05 22:59:24",
+    "site_now": "2026-12-06 22:59:29",
     "plugin_updates": [
       {
         "name": "simple-cloudflare-turnstile",
@@ -489,15 +489,15 @@
     },
     "gsc": {
       "status": "已接入（只读）",
-      "reason": "近 28 天点击 8、曝光 329、平均排名 20.8（数据截至 2026-12-04，约滞后 2 天）。"
+      "reason": "近 28 天点击 8、曝光 354、平均排名 20.6（数据截至 2026-12-05，约滞后 2 天）。"
     },
     "ga4": {
       "status": "已接入（只读）",
-      "reason": "GA4（G-YSHC1H91WK）：近 14 天会话 59、用户 26；近 7 天会话 32。"
+      "reason": "GA4（G-YSHC1H91WK）：近 14 天会话 61、用户 27；近 7 天会话 28。"
     },
     "funnel": {
       "status": "部分接入（GA4 事件）",
-      "reason": "近 14 天 GA4 事件：浏览商品 27 → 加购 0 → 开始结账 0 → 购买 0（站内无自有埋点，以 GA4 事件为准）。"
+      "reason": "近 14 天 GA4 事件：浏览商品 29 → 加购 0 → 开始结账 0 → 购买 0（站内无自有埋点，以 GA4 事件为准）。"
     }
   },
   "google": {
@@ -505,21 +505,21 @@
       "status": "ok",
       "error": null,
       "window_14d": {
-        "start": "2026-11-22",
-        "end": "2026-12-05",
-        "sessions": 59,
-        "users": 26,
-        "pageviews": 193
+        "start": "2026-11-23",
+        "end": "2026-12-06",
+        "sessions": 61,
+        "users": 27,
+        "pageviews": 218
       },
       "window_7d": {
-        "start": "2026-11-29",
-        "end": "2026-12-05",
-        "sessions": 32,
-        "users": 18,
-        "pageviews": 89
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "sessions": 28,
+        "users": 20,
+        "pageviews": 100
       },
       "events_14d": {
-        "view_item": 27,
+        "view_item": 29,
         "add_to_cart": 0,
         "begin_checkout": 0,
         "purchase": 0
@@ -531,7 +531,7 @@
         },
         {
           "channel": "Organic Search",
-          "sessions": 9
+          "sessions": 11
         },
         {
           "channel": "AI Assistant",
@@ -583,13 +583,13 @@
           "users": 3
         },
         {
-          "date": "2026-12-01",
-          "sessions": 3,
-          "users": 2
+          "date": "2026-12-06",
+          "sessions": 4,
+          "users": 3
         },
         {
-          "date": "2026-11-22",
-          "sessions": 2,
+          "date": "2026-12-01",
+          "sessions": 3,
           "users": 2
         },
         {
@@ -618,28 +618,23 @@
       "status": "ok",
       "error": null,
       "window_28d": {
-        "start": "2026-11-08",
-        "end": "2026-12-05",
+        "start": "2026-11-09",
+        "end": "2026-12-06",
         "clicks": 8,
-        "impressions": 329,
-        "ctr": 2.43,
-        "position": 20.8
+        "impressions": 354,
+        "ctr": 2.26,
+        "position": 20.6
       },
       "window_7d": {
-        "start": "2026-11-29",
-        "end": "2026-12-05",
+        "start": "2026-11-30",
+        "end": "2026-12-06",
         "clicks": 2,
-        "impressions": 147,
-        "ctr": 1.36,
-        "position": 20.5
+        "impressions": 148,
+        "ctr": 1.35,
+        "position": 20.6
       },
-      "data_through": "2026-12-04",
+      "data_through": "2026-12-05",
       "daily_14d": [
-        {
-          "date": "2026-11-22",
-          "clicks": 0,
-          "impressions": 11
-        },
         {
           "date": "2026-11-23",
           "clicks": 0,
@@ -699,6 +694,11 @@
           "date": "2026-12-04",
           "clicks": 1,
           "impressions": 27
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 0,
+          "impressions": 28
         }
       ],
       "top_queries": [
@@ -706,7 +706,7 @@
           "query": "discreet day collar",
           "clicks": 2,
           "impressions": 19,
-          "position": 22.3
+          "position": 21.5
         },
         {
           "query": "discrete day collar",
@@ -719,6 +719,12 @@
           "clicks": 0,
           "impressions": 1,
           "position": 5
+        },
+        {
+          "query": "birthday stone november",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 9
         },
         {
           "query": "black friday jewelry",
@@ -739,6 +745,12 @@
           "position": 99
         },
         {
+          "query": "collar ring",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 44
+        },
+        {
           "query": "day collar",
           "clicks": 0,
           "impressions": 1,
@@ -749,32 +761,20 @@
           "clicks": 0,
           "impressions": 1,
           "position": 9
-        },
-        {
-          "query": "day collar meaning",
-          "clicks": 0,
-          "impressions": 1,
-          "position": 31
-        },
-        {
-          "query": "day collars",
-          "clicks": 0,
-          "impressions": 1,
-          "position": 17
         }
       ],
       "top_pages": [
         {
           "page": "https://discreetcollars.com/",
           "clicks": 7,
-          "impressions": 95,
-          "position": 16.6
+          "impressions": 102,
+          "position": 16.3
         },
         {
           "page": "https://discreetcollars.com/day-collar-for-men/",
           "clicks": 1,
-          "impressions": 8,
-          "position": 7
+          "impressions": 9,
+          "position": 7.3
         },
         {
           "page": "https://discreetcollars.com/ItemPage/4942543",
@@ -785,8 +785,8 @@
         {
           "page": "https://discreetcollars.com/about-us/",
           "clicks": 0,
-          "impressions": 15,
-          "position": 6.1
+          "impressions": 16,
+          "position": 6.2
         },
         {
           "page": "https://discreetcollars.com/black-friday-jewelry-shopping-list-check-hardware-first/",
@@ -870,7 +870,7 @@
         },
         {
           "offerId": "8599",
-          "title": "Stainless Steel Beaded Ball Chain Choker — Polished Minimalist Day Collar Necklace, Everyday Waterproof",
+          "title": "Polished Stainless Steel Beaded Ball Chain Day Collar",
           "free_approved": false,
           "issues": []
         },
@@ -894,7 +894,7 @@
         },
         {
           "offerId": "8592",
-          "title": "Mirror Polish Titanium Steel Pendant Necklace — Minimalist Everyday Day Collar on Fine Chain, Waterproof",
+          "title": "Discreet Mirror Pendant Necklace – Polished Titanium Steel on Fine Rope Chain",
           "free_approved": false,
           "issues": []
         },
@@ -906,7 +906,7 @@
         },
         {
           "offerId": "8601",
-          "title": "Stainless Steel Woven Mesh Choker Necklace — Sleek Low-Profile Day Collar, Tarnish-Free Everyday Jewelry",
+          "title": "Stainless Steel Braided Mesh Day Collar with Smooth Barrel Clasp",
           "free_approved": false,
           "issues": []
         },
@@ -933,7 +933,7 @@
       "payment": "stripe_cc",
       "date_cst": "2026-09-11 07:43:14"
     },
-    "days_since_last_real_order": 86
+    "days_since_last_real_order": 87
   },
   "alerts": [
     {
@@ -949,16 +949,16 @@
     {
       "level": "info",
       "tag": "内容",
-      "text": "博客《The Moment You Hand It Over: How to Give a Necklace on Christmas Night》已发布。"
+      "text": "博客《No Size, No Problem: How to Buy Her a Necklace Without Knowing Her Size》已发布。"
     }
   ],
   "notes": [
     "2026-11-17 起 Cloudflare 边缘缓存上线：源站日志只记录未命中缓存的请求，人类产品页浏览为下限，低于真实值。",
-    "源站日志只保留约 2026-12-02 起（旧日志已轮转），此前的人类浏览数无记录。",
+    "源站日志只保留约 2026-12-03 起（旧日志已轮转），此前的人类浏览数无记录。",
     "Cloudflare 今日数据为当日部分值（按 UTC 日统计，到采集时刻）。",
     "订单与博客时间为站内时区（UTC-8）换算为北京时间后统计；站内原记录如 #8499 为 2026-09-10。",
     "加购/结账数来自 GA4 事件（近 14 天），站内无自有埋点；购买事件数与订单数口径不同，以订单为准。",
     "GA4 会话为真实人类会话，与 Cloudflare 去重访客（含爬虫）口径不同，两处数字对不上是正常的。",
-    "GSC 数据约滞后 2 天（本次截至 2026-12-04）；GMC 商品状态为拉取时刻快照，警告未解除前商品仍不展示。"
+    "GSC 数据约滞后 2 天（本次截至 2026-12-05）；GMC 商品状态为拉取时刻快照，警告未解除前商品仍不展示。"
   ]
 }
