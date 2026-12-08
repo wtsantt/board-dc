@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at": "2026-12-08 17:20",
+    "updated_at": "2026-12-08 17:22",
     "data_as_of": "2026-12-08",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-05 起，8 个文件，284726 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-05 起，8 个文件，285016 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
       "channels": "channels-status.json（人工维护的引流渠道事实记录）",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
@@ -23,7 +23,7 @@
     "orders_total": 5,
     "revenue_total": 569.29,
     "aov": 113.86,
-    "visitors_today": 1145,
+    "visitors_today": 1152,
     "human_product_views_today": 150,
     "conversion_today_pct": 0.0,
     "days_since_last_real_order": 88
@@ -226,15 +226,15 @@
     },
     {
       "date": "2026-12-08",
-      "cf_requests": 47086,
-      "cf_pageviews": 11450,
-      "cf_cached": 11007,
-      "cf_uniques": 1145,
+      "cf_requests": 47354,
+      "cf_pageviews": 11516,
+      "cf_cached": 11069,
+      "cf_uniques": 1152,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 63688,
-      "origin_bot": 59593,
-      "origin_human": 4095,
+      "origin_total": 63978,
+      "origin_bot": 59836,
+      "origin_human": 4142,
       "human_product_views": 150,
       "human_unique_ips": 898,
       "partial_day": true
@@ -444,6 +444,22 @@
       },
       {
         "board": "Discreet Day Collars",
+        "date": "2026-11-27",
+        "file": "dc-8592-r2.jpg",
+        "pin_url": null,
+        "sku": 8592,
+        "title": "Mirror Pendant, Closer to the Details"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-04",
+        "file": "dc-8592-r3.jpg",
+        "pin_url": null,
+        "sku": 8592,
+        "title": "Mirror Pendant Necklace in a Real Flat Lay"
+      },
+      {
+        "board": "Discreet Day Collars",
         "date": "2026-12-06",
         "file": "dc-paperclip-hero.jpg",
         "pin_url": null,
@@ -559,7 +575,7 @@
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-12-08 01:20:39",
+    "site_now": "2026-12-08 01:22:56",
     "plugin_updates": [
       {
         "name": "simple-cloudflare-turnstile",
