@@ -1,13 +1,14 @@
 {
   "meta": {
-    "updated_at": "2026-12-08 14:59",
+    "updated_at": "2026-12-08 17:16",
     "data_as_of": "2026-12-08",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-05 起，8 个文件，276601 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-05 起，8 个文件，284395 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
+      "channels": "channels-status.json（人工维护的引流渠道事实记录）",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
       "gmc": "Merchant API（服务账号只读，Merchant ID 5675110197）"
     },
@@ -22,8 +23,8 @@
     "orders_total": 5,
     "revenue_total": 569.29,
     "aov": 113.86,
-    "visitors_today": 1010,
-    "human_product_views_today": 130,
+    "visitors_today": 1145,
+    "human_product_views_today": 148,
     "conversion_today_pct": 0.0,
     "days_since_last_real_order": 88
   },
@@ -225,28 +226,28 @@
     },
     {
       "date": "2026-12-08",
-      "cf_requests": 36389,
-      "cf_pageviews": 9083,
-      "cf_cached": 8776,
-      "cf_uniques": 1010,
+      "cf_requests": 46725,
+      "cf_pageviews": 11369,
+      "cf_cached": 10926,
+      "cf_uniques": 1145,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 55563,
-      "origin_bot": 52430,
-      "origin_human": 3133,
-      "human_product_views": 130,
-      "human_unique_ips": 843,
+      "origin_total": 63357,
+      "origin_bot": 59343,
+      "origin_human": 4014,
+      "human_product_views": 148,
+      "human_unique_ips": 896,
       "partial_day": true
     }
   ],
   "traffic_sources": {
     "window": "2026-12-05 至 2026-12-08（仅日志覆盖日期内的人类产品页浏览）",
-    "total": 536,
+    "total": 554,
     "split": {
       "google": 1,
       "pinterest": 0,
       "instagram": 0,
-      "direct": 328,
+      "direct": 346,
       "internal": 201,
       "other": 6
     }
@@ -294,8 +295,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-gold-block-bar-necklace-gold-tone-titanium-steel-on-fine-snake-chain-with-lobster-clasp/",
-      "views_14d": 20,
-      "views_today": 5
+      "views_14d": 21,
+      "views_today": 6
     },
     {
       "id": 8599,
@@ -309,8 +310,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-beaded-ball-chain-necklace-polished-stainless-steel-with-textured-barrel-clasp/",
-      "views_14d": 12,
-      "views_today": 2
+      "views_14d": 13,
+      "views_today": 3
     },
     {
       "id": 8592,
@@ -324,8 +325,8 @@
       "stock_status": "instock",
       "status": "publish",
       "url": "https://discreetcollars.com/product/discreet-mirror-pendant-necklace-polished-titanium-steel-on-fine-rope-chain/",
-      "views_14d": 16,
-      "views_today": 3
+      "views_14d": 18,
+      "views_today": 5
     },
     {
       "id": 8809,
@@ -473,7 +474,7 @@
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-12-07 22:59:24",
+    "site_now": "2026-12-08 01:16:21",
     "plugin_updates": [
       {
         "name": "simple-cloudflare-turnstile",
@@ -491,7 +492,7 @@
   "integrations": {
     "gmc": {
       "status": "已接入（只读）",
-      "reason": "14 款商品免费列表全部未批准（Misrepresentation 警告）；运费服务与退货政策已于 12-01 补齐，12-01 提交的复核已于 12-04 被拒，仍是 Misrepresentation；具体原因只在 Merchant Center 里可见，须查看后再修，再次申请可能须等一段时间。"
+      "reason": "免费列表已批准 14/14 款；Misrepresentation 停用已于 2026-12-08 解除（案号 6-8900000041907），展示同步 24–48 小时，预计 12-09～10 恢复。"
     },
     "gsc": {
       "status": "未接入",
@@ -499,11 +500,11 @@
     },
     "ga4": {
       "status": "已接入（只读）",
-      "reason": "GA4（G-YSHC1H91WK）：近 14 天会话 60、用户 28；近 7 天会话 28。"
+      "reason": "GA4（G-YSHC1H91WK）：近 14 天会话 62、用户 30；近 7 天会话 30。"
     },
     "funnel": {
       "status": "部分接入（GA4 事件）",
-      "reason": "近 14 天 GA4 事件：浏览商品 30 → 加购 0 → 开始结账 0 → 购买 0（站内无自有埋点，以 GA4 事件为准）。"
+      "reason": "近 14 天 GA4 事件：浏览商品 31 → 加购 0 → 开始结账 0 → 购买 0（站内无自有埋点，以 GA4 事件为准）。"
     }
   },
   "google": {
@@ -513,19 +514,19 @@
       "window_14d": {
         "start": "2026-11-24",
         "end": "2026-12-07",
-        "sessions": 60,
-        "users": 28,
-        "pageviews": 216
+        "sessions": 62,
+        "users": 30,
+        "pageviews": 224
       },
       "window_7d": {
         "start": "2026-12-01",
         "end": "2026-12-07",
-        "sessions": 28,
-        "users": 21,
-        "pageviews": 101
+        "sessions": 30,
+        "users": 23,
+        "pageviews": 109
       },
       "events_14d": {
-        "view_item": 30,
+        "view_item": 31,
         "add_to_cart": 0,
         "begin_checkout": 0,
         "purchase": 0
@@ -537,7 +538,7 @@
         },
         {
           "channel": "Organic Search",
-          "sessions": 11
+          "sessions": 13
         },
         {
           "channel": "AI Assistant",
@@ -549,7 +550,7 @@
         },
         {
           "channel": "Unassigned",
-          "sessions": 1
+          "sessions": 2
         }
       ],
       "daily_14d": [
@@ -599,6 +600,11 @@
           "users": 2
         },
         {
+          "date": "2026-12-07",
+          "sessions": 3,
+          "users": 3
+        },
+        {
           "date": "2026-11-28",
           "sessions": 2,
           "users": 1
@@ -612,11 +618,6 @@
           "date": "2026-11-30",
           "sessions": 1,
           "users": 1
-        },
-        {
-          "date": "2026-12-07",
-          "sessions": 1,
-          "users": 1
         }
       ]
     },
@@ -628,94 +629,196 @@
       "status": "ok",
       "error": null,
       "total": 14,
-      "free_approved": 0,
+      "free_approved": 14,
       "products": [
         {
           "offerId": "8720",
           "title": "Polished Silver Apple Pendant Necklace on Fine Snake Chain",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8757",
           "title": "Polished Silver Knot Bracelet on Fine Link Chain",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8739",
           "title": "Silver Geometric Block Bead Necklace on Fine Snake Chain",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8745",
           "title": "Silver Beaded Chain Necklace with Intertwined Twist Rings",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8728",
           "title": "Polished Silver Pebble Pendant Necklace on Fine Snake Chain",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8708",
           "title": "Polished Silver Crescent Moon Necklace on Link Chain",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8599",
           "title": "Polished Stainless Steel Beaded Ball Chain Day Collar",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8605",
           "title": "Stainless Steel Twisted Rope Chain Necklace — Minimalist Day Collar Choker, Everyday Wear",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8751",
           "title": "Double-Layer Silver Snake Chain Necklace with Barrel Beads",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8663",
           "title": "Gold Titanium Steel Block Bar Necklace — Minimalist Collarbone Chain, Adjustable",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8592",
           "title": "Discreet Mirror Pendant Necklace – Polished Titanium Steel on Fine Rope Chain",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8714",
           "title": "Polished Silver Heart Pendant Necklace on Fine Link Chain",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8601",
           "title": "Stainless Steel Braided Mesh Day Collar with Smooth Barrel Clasp",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         },
         {
           "offerId": "8733",
           "title": "Silver Beaded Snake Chain Necklace",
-          "free_approved": false,
+          "free_approved": true,
           "issues": []
         }
       ]
     }
+  },
+  "channels": {
+    "_note": "引流渠道分发效果（人工维护的事实，不是自动抓取）。采集器每次运行读本文件，写入 dc-dashboard-data.json 的 channels 段；看板总览页渲染。数字为 0 就是 0，不编造；每条注明来源和日期。渠道状态变化后（如 Pin 排期完成、TikTok 首条发出、GMC 同步恢复）由维护任务更新本文件，下次 15:00 自动重建后生效。",
+    "channels": [
+      {
+        "account": "discreetcollars.com 博客",
+        "as_of": "2026-12-08",
+        "content": "近 7 天 5 篇，每天约 10:10 一篇；最新 12-08《The Bangle Is Back…》（#9127）",
+        "conversion": "0（全站漏斗 14 天：浏览商品 30 → 加购 0 → 结账 0 → 购买 0）",
+        "name": "博客 SEO",
+        "reach": "GSC 28 天：点击 8、曝光 354、CTR 2.26%、平均排名 20.6（截至 12-05）；7 天：点击 2、曝光 148、CTR 1.35%、排名 20.6；关键词 “discreet day collar” CTR 12.5%",
+        "site": "GA4 自然搜索 14 天 11 会话；Site Kit 周报 11-30～12-06：自然搜索 8（+700%）、搜索点击 3（-25%）",
+        "source": "Search Console（2026-12-08 人工核查；当日自动拉取失败 IncompleteRead）、Site Kit 周报 11-30～12-06、GA4",
+        "status": "微弱起量：曝光在涨（周环比 +51.2%），点击仍是个位数",
+        "status_level": "yellow"
+      },
+      {
+        "account": "@discreetcollars",
+        "as_of": "2026-12-08",
+        "content": "本批已发 3 枚（8875 12-06、9040 12-07、8969 12-08）；已排期 8 枚（8993 12-09 + 7 枚 12-10～12-16）；另 2 枚（9181、9182）排期进行中（12-17、12-18）；商品目录 14/14 已接入（12-06）",
+        "conversion": "0（评判标准：产品页会话 ≥200 再看加购/结账，尚未达到）",
+        "name": "Pinterest",
+        "reach": "未统计（无免费 API，平台内数据未拉取）",
+        "site": "12-05～12-08 人类产品页浏览 536 次中 Pinterest 来源 0",
+        "source": "Pinterest 排期记录、源站 Caddy 日志（dc-dashboard-data.json）",
+        "status": "分发未起效：发了 3 枚、排了 8 枚，站内引流仍为 0",
+        "status_level": "yellow"
+      },
+      {
+        "account": "@discreetcollars（1 粉丝）",
+        "as_of": "2026-12-08",
+        "content": "每天约 12:14 一条；最新 12-08 8231 细环轮播（instagram.com/p/DgrH2RRjn1K/）",
+        "conversion": "0",
+        "name": "Instagram",
+        "reach": "最近 3 条 0 浏览；7 天自然浏览 3 次，全来自唯一 1 个粉丝",
+        "site": "被推广产品页 12-07 0 访问；GA4 14 天 Organic Social 合计 3 会话",
+        "source": "Instagram 账号数据（2026-12-08 人工核查）、GA4",
+        "status": "瓶颈在账号分发：1 个粉丝、最近 3 条 0 浏览",
+        "status_level": "yellow"
+      },
+      {
+        "account": "@discreetcollars（3 关注、1 粉丝、0 视频）",
+        "as_of": "2026-12-08",
+        "content": "0 条已发；队列 3 条待发：12-09 双指检查、12-10 三领口、12-11 叠戴三规则",
+        "conversion": "0",
+        "name": "TikTok",
+        "reach": "0（未发）",
+        "site": "0",
+        "source": "TikTok 账号（2026-12-08 核查）",
+        "status": "未启动：首条定 12-09 约 08:10 发，待 king 在 Mac Chrome 恢复登录；暖号已连停 4 天",
+        "status_level": "grey"
+      },
+      {
+        "account": "@discreetcollars（UCjP81nTS9BOYtOt225j9Z2A）",
+        "as_of": "2026-12-08",
+        "content": "1 条视频（晨光 Short，youtube.com/shorts/0WrjmvMhGm4）",
+        "conversion": "0",
+        "name": "YouTube Shorts",
+        "reach": "未统计",
+        "site": "未统计",
+        "source": "YouTube 频道（2026-12-08 核查）",
+        "status": "只有 1 条测试视频，播放数未统计",
+        "status_level": "grey"
+      },
+      {
+        "account": "facebook.com/discreetcollars（0 粉丝）",
+        "as_of": "2026-12-08",
+        "content": "0 帖子（12-05 建成，封面未设）",
+        "conversion": "0",
+        "name": "Facebook Page",
+        "reach": "0 粉丝",
+        "site": "0",
+        "source": "Facebook Page（2026-12-08 核查）",
+        "status": "未启动：建好未发帖",
+        "status_level": "grey"
+      },
+      {
+        "account": "@discreetcollar（0 粉丝）",
+        "as_of": "2026-12-08",
+        "content": "9 帖；首条产品帖 11-30 发出时 0 互动",
+        "conversion": "0",
+        "name": "X",
+        "reach": "0 粉丝",
+        "site": "未统计",
+        "source": "X 账号（2026-12-08 核查）",
+        "status": "未起量：9 帖、0 粉丝",
+        "status_level": "yellow"
+      },
+      {
+        "account": "Merchant ID 5675110197",
+        "as_of": "2026-12-08",
+        "content": "14 款在 Feed 中",
+        "conversion": "0",
+        "name": "Google 免费商品列表（GMC）",
+        "reach": "Misrepresentation 停用已于 12-08 13:57 解除（案号 6-8900000041907）；14 款 FREE_LISTINGS 美国全部已批准（Merchant API 12-08 14:10 核实，0 款未批）；展示同步 24–48 小时，预计 12-09～10 恢复",
+        "site": "待同步恢复后观察（停用期间 0）",
+        "source": "Merchant API（服务账号只读，2026-12-08 14:10 核实）、Google 支持邮件",
+        "status": "刚解封、同步中：12-09～10 后看展示与点击",
+        "status_level": "yellow"
+      }
+    ],
+    "updated_at": "2026-12-08 17:15"
   },
   "goal_progress": {
     "target_per_day": 10,
@@ -735,9 +838,9 @@
   },
   "alerts": [
     {
-      "level": "red",
+      "level": "green",
       "tag": "GMC",
-      "text": "Merchant Center Misrepresentation 警告（2026-11-19，Merchant ID 5675110197）：免费列表与购物广告无法展示；根因已修（387 个幽灵商品已删、商家信息已补），运费服务与退货政策已于 12-01 补齐，Feed 运费列已清空，14 款仍全部未批准；12-01 提交的复核已于 12-04 被拒（仍是 Misrepresentation），具体原因只在 Merchant Center 里可见，须查看后再修；再次申请可能须等一段时间。"
+      "text": "Merchant Center Misrepresentation 停用已于 2026-12-08 解除（案号 6-8900000041907，Merchant ID 5675110197）：14 款免费列表美国全部已批准，展示同步 24–48 小时，预计 12-09～10 恢复。"
     },
     {
       "level": "yellow",
