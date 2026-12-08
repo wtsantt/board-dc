@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at": "2026-12-08 17:17",
+    "updated_at": "2026-12-08 17:20",
     "data_as_of": "2026-12-08",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-05 起，8 个文件，284488 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-05 起，8 个文件，284726 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
       "channels": "channels-status.json（人工维护的引流渠道事实记录）",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
@@ -24,7 +24,7 @@
     "revenue_total": 569.29,
     "aov": 113.86,
     "visitors_today": 1145,
-    "human_product_views_today": 149,
+    "human_product_views_today": 150,
     "conversion_today_pct": 0.0,
     "days_since_last_real_order": 88
   },
@@ -226,29 +226,29 @@
     },
     {
       "date": "2026-12-08",
-      "cf_requests": 46872,
-      "cf_pageviews": 11406,
-      "cf_cached": 10963,
+      "cf_requests": 47086,
+      "cf_pageviews": 11450,
+      "cf_cached": 11007,
       "cf_uniques": 1145,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 63450,
-      "origin_bot": 59422,
-      "origin_human": 4028,
-      "human_product_views": 149,
-      "human_unique_ips": 897,
+      "origin_total": 63688,
+      "origin_bot": 59593,
+      "origin_human": 4095,
+      "human_product_views": 150,
+      "human_unique_ips": 898,
       "partial_day": true
     }
   ],
   "traffic_sources": {
     "window": "2026-12-05 至 2026-12-08（仅日志覆盖日期内的人类产品页浏览）",
-    "total": 555,
+    "total": 556,
     "split": {
       "google": 1,
       "pinterest": 0,
       "instagram": 0,
       "direct": 346,
-      "internal": 202,
+      "internal": 203,
       "other": 6
     }
   },
@@ -441,40 +441,125 @@
         "sku": 8810,
         "title": "Brushed Silver Star Cutout Bangle",
         "pin_url": "https://www.pinterest.com/pin/1125970344378614292/"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-06",
+        "file": "dc-paperclip-hero.jpg",
+        "pin_url": null,
+        "sku": 8875,
+        "title": "Paperclip Link Chain Day Collar in Polished Steel"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-07",
+        "file": "dc-vegan-oring-hero.jpg",
+        "pin_url": null,
+        "sku": 9040,
+        "title": "Waterproof Vegan Leather Day Collar — Matte Black"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-08",
+        "file": "01-hero.jpg",
+        "pin_url": null,
+        "sku": 8969,
+        "title": "Satin Herringbone Day Collar in Brushed Steel"
       }
     ],
     "pins_scheduled": [
       {
         "board": "Discreet Day Collars",
-        "date": "2026-11-27",
-        "file": "dc-8592-r2.jpg",
-        "sku": 8592,
-        "title": "Mirror Pendant, Closer to the Details"
+        "date": "2026-12-09",
+        "file": "01-hero-1.jpg",
+        "sku": 8993,
+        "title": "Satin Twisted Cable Day Collar in Brushed Steel"
       },
       {
         "board": "Discreet Day Collars",
-        "date": "2026-12-04",
-        "file": "dc-8592-r3.jpg",
-        "sku": 8592,
-        "title": "Mirror Pendant Necklace in a Real Flat Lay"
+        "date": "2026-12-10",
+        "file": "dc-interlocking-rings-hang.png",
+        "sku": 9138,
+        "title": "Three Interlocking Rings Necklace in Polished Silver"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-11",
+        "file": "dc-two-tone-rings-hero.png",
+        "sku": 9139,
+        "title": "Two-Tone Double Ring Necklace — Silver and Gold"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-12",
+        "file": "dc-openwork-ring-hero.png",
+        "sku": 9150,
+        "title": "Openwork Ring Necklace in Polished Silver"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-13",
+        "file": "dc-bolt-nut-hero.png",
+        "sku": 9151,
+        "title": "Bolt and Nut Necklace — Industrial Minimal"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-14",
+        "file": "dc-cylinder-hero.png",
+        "sku": 9163,
+        "title": "Grooved Cylinder Necklace in Polished Silver"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-15",
+        "file": "dc-domed-ring-hero.png",
+        "sku": 9164,
+        "title": "Domed Ring Necklace in Polished Silver"
+      },
+      {
+        "board": "Everyday Silver",
+        "date": "2026-12-16",
+        "file": "dc-roman-rings-hero.png",
+        "sku": 9170,
+        "title": "Roman Numeral Double Ring Bracelet"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-17",
+        "file": "dc-smooth-cylinder-hero.png",
+        "sku": 9181,
+        "title": "Smooth Cylinder Necklace in Polished Silver"
+      },
+      {
+        "board": "Discreet Day Collars",
+        "date": "2026-12-18",
+        "file": "dc-purple-ring-hero.png",
+        "sku": 9182,
+        "title": "Purple Ring Necklace — Deep Violet on Silver"
       }
     ],
     "pins_today": [],
-    "next_pin": null,
-    "ig_last": {
-      "date": "2026-11-19",
-      "media_id": "18100798085434791",
-      "title": "8663 金色方块轮播（3 张实物图）",
-      "url": "https://www.instagram.com/p/Df4-tlSDlFs/"
+    "next_pin": {
+      "board": "Discreet Day Collars",
+      "date": "2026-12-09",
+      "file": "01-hero-1.jpg",
+      "sku": 8993,
+      "title": "Satin Twisted Cable Day Collar in Brushed Steel"
     },
-    "ig_pending": "8599 圆珠颈圈轮播草稿已备好，待 king 回“发”；8592 轮播待其 Pin 发出后再发。"
+    "ig_last": {
+      "date": "2026-12-08",
+      "title": "8231 细环轮播",
+      "url": "https://www.instagram.com/p/DgrH2RRjn1K/"
+    },
+    "ig_pending": "12-09 双圈蛇链/串珠、12-10 9093 爱心链节人造革颈环、12-11 8809 双层镂空手镯（每天约 12:14 自动发，不等确认）。"
   },
   "health": {
     "homepage_status": 200,
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-12-08 01:17:37",
+    "site_now": "2026-12-08 01:20:39",
     "plugin_updates": [
       {
         "name": "simple-cloudflare-turnstile",
