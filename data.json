@@ -1,19 +1,19 @@
 {
   "meta": {
-    "updated_at": "2026-12-08 17:16",
+    "updated_at": "2026-12-08 17:17",
     "data_as_of": "2026-12-08",
     "tz": "Asia/Shanghai",
     "sources": {
       "orders": "WooCommerce（SSH wp eval，HPOS）",
       "cloudflare": "Cloudflare GraphQL（zone ad11…0515）",
-      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-05 起，8 个文件，284395 行）",
+      "origin_logs": "源站 Caddy 日志（主机侧分析，2026-12-05 起，8 个文件，284488 行）",
       "content": "content-status.json（人工维护的事实记录）+ WooCommerce 博客实查",
       "channels": "channels-status.json（人工维护的引流渠道事实记录）",
       "ga4": "GA4 Data API（服务账号只读，Property 510245928）",
       "gmc": "Merchant API（服务账号只读，Merchant ID 5675110197）"
     },
     "errors": [
-      "Google GSC：GSC 拉取失败：IncompleteRead(1601 bytes read)"
+      "Google GSC：GSC 拉取失败：Remote end closed connection without response"
     ]
   },
   "kpis": {
@@ -24,7 +24,7 @@
     "revenue_total": 569.29,
     "aov": 113.86,
     "visitors_today": 1145,
-    "human_product_views_today": 148,
+    "human_product_views_today": 149,
     "conversion_today_pct": 0.0,
     "days_since_last_real_order": 88
   },
@@ -226,29 +226,29 @@
     },
     {
       "date": "2026-12-08",
-      "cf_requests": 46725,
-      "cf_pageviews": 11369,
-      "cf_cached": 10926,
+      "cf_requests": 46872,
+      "cf_pageviews": 11406,
+      "cf_cached": 10963,
       "cf_uniques": 1145,
       "log_covered": true,
       "log_partial": true,
-      "origin_total": 63357,
-      "origin_bot": 59343,
-      "origin_human": 4014,
-      "human_product_views": 148,
-      "human_unique_ips": 896,
+      "origin_total": 63450,
+      "origin_bot": 59422,
+      "origin_human": 4028,
+      "human_product_views": 149,
+      "human_unique_ips": 897,
       "partial_day": true
     }
   ],
   "traffic_sources": {
     "window": "2026-12-05 至 2026-12-08（仅日志覆盖日期内的人类产品页浏览）",
-    "total": 554,
+    "total": 555,
     "split": {
       "google": 1,
       "pinterest": 0,
       "instagram": 0,
       "direct": 346,
-      "internal": 201,
+      "internal": 202,
       "other": 6
     }
   },
@@ -474,7 +474,7 @@
     "homepage_heroes_found": 5,
     "homepage_error": null,
     "wp_version": "7.1.5",
-    "site_now": "2026-12-08 01:16:21",
+    "site_now": "2026-12-08 01:17:37",
     "plugin_updates": [
       {
         "name": "simple-cloudflare-turnstile",
@@ -496,7 +496,7 @@
     },
     "gsc": {
       "status": "未接入",
-      "reason": "GSC 数据拉取失败：GSC 拉取失败：IncompleteRead(1601 bytes read)；下次 15:00 自动重试。"
+      "reason": "GSC 数据拉取失败：GSC 拉取失败：Remote end closed connection without response；下次 15:00 自动重试。"
     },
     "ga4": {
       "status": "已接入（只读）",
@@ -623,7 +623,7 @@
     },
     "gsc": {
       "status": "error",
-      "error": "GSC 拉取失败：IncompleteRead(1601 bytes read)"
+      "error": "GSC 拉取失败：Remote end closed connection without response"
     },
     "gmc": {
       "status": "ok",
@@ -725,10 +725,10 @@
         "account": "discreetcollars.com 博客",
         "as_of": "2026-12-08",
         "content": "近 7 天 5 篇，每天约 10:10 一篇；最新 12-08《The Bangle Is Back…》（#9127）",
-        "conversion": "0（全站漏斗 14 天：浏览商品 30 → 加购 0 → 结账 0 → 购买 0）",
+        "conversion": "0（全站漏斗 14 天：浏览商品 31 → 加购 0 → 结账 0 → 购买 0）",
         "name": "博客 SEO",
         "reach": "GSC 28 天：点击 8、曝光 354、CTR 2.26%、平均排名 20.6（截至 12-05）；7 天：点击 2、曝光 148、CTR 1.35%、排名 20.6；关键词 “discreet day collar” CTR 12.5%",
-        "site": "GA4 自然搜索 14 天 11 会话；Site Kit 周报 11-30～12-06：自然搜索 8（+700%）、搜索点击 3（-25%）",
+        "site": "GA4 自然搜索 14 天 13 会话；Site Kit 周报 11-30～12-06：自然搜索 8（+700%）、搜索点击 3（-25%）",
         "source": "Search Console（2026-12-08 人工核查；当日自动拉取失败 IncompleteRead）、Site Kit 周报 11-30～12-06、GA4",
         "status": "微弱起量：曝光在涨（周环比 +51.2%），点击仍是个位数",
         "status_level": "yellow"
@@ -736,11 +736,11 @@
       {
         "account": "@discreetcollars",
         "as_of": "2026-12-08",
-        "content": "本批已发 3 枚（8875 12-06、9040 12-07、8969 12-08）；已排期 8 枚（8993 12-09 + 7 枚 12-10～12-16）；另 2 枚（9181、9182）排期进行中（12-17、12-18）；商品目录 14/14 已接入（12-06）",
+        "content": "本批已发 3 枚（8875 12-06、9040 12-07、8969 12-08）；已排期 10 枚（8993 12-09 + 7 枚 12-10～12-16 + 9181 12-17、9182 12-18）；商品目录 14/14 已接入（12-06）",
         "conversion": "0（评判标准：产品页会话 ≥200 再看加购/结账，尚未达到）",
         "name": "Pinterest",
         "reach": "未统计（无免费 API，平台内数据未拉取）",
-        "site": "12-05～12-08 人类产品页浏览 536 次中 Pinterest 来源 0",
+        "site": "12-05～12-08 人类产品页浏览 554 次中 Pinterest 来源 0",
         "source": "Pinterest 排期记录、源站 Caddy 日志（dc-dashboard-data.json）",
         "status": "分发未起效：发了 3 枚、排了 8 枚，站内引流仍为 0",
         "status_level": "yellow"
@@ -818,7 +818,7 @@
         "status_level": "yellow"
       }
     ],
-    "updated_at": "2026-12-08 17:15"
+    "updated_at": "2026-12-08 17:20"
   },
   "goal_progress": {
     "target_per_day": 10,
